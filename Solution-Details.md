@@ -5,6 +5,8 @@ Following is the list I have which shows what tasks I have completed, out of the
 * Automation to Test Compose Functionality - **DONE** - The Java file **_TC003.java_** contains the actual automation script.
 * Automate in BDD style - **DONE** 
 
+**NOTE** - Please refer Test Cases attached in the repository to get more details about solutions and its test cases files.
+
 
 ### THANKS!!
 
